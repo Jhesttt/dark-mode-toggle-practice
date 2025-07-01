@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+    --bg: #ffffff;
+    --text: #1f2937;
+    --card: #ffffff;
+    --button: #fcd34d;
+    --button-hover: #fde68a;
+}
+
+.dark {
+    --bg: #1f2937;
+    --text: #f3f4f6;
+    --card: #374151;
+    --button: #facc15;
+    --button-hover: #eab308;
+}
